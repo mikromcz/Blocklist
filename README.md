@@ -6,13 +6,13 @@ V AdGuard Home: Filters -> DNS Blocklists -> Add Blocklist.
 
 ## Aktualizace
 
-``python aktualizuj.py`` stahne zdroje, doplni nove domeny do coi.txt a dezinfo.txt, seradi je a odebere duplicity. Staci Python 3, nic dalsiho se neinstaluje.
+``python aktualizuj.py`` stáhne zdroje, doplní nové domény do coi.txt a dezinfo.txt, seřadí je a odebere duplicity. Stačí Python 3, nic dalšího se neinstaluje.
 
-Domeny, ktere se nemaji blokovat, patri do vyjimky.txt. Seznam filmyserialy.txt se udrzuje rucne.
+Domény, které se nemají blokovat, patří do vyjimky.txt. Seznam filmyserialy.txt se udržuje ručně.
 
-## CZ rizikove eshopy
+## CZ rizikové eshopy
 
-Seznam rizikovych obchodu podle Ceske obchodni inspekce a dalsich. Prakticky data ze seznamu nize spojena do jednoho.
+Seznam rizikových obchodů podle České obchodní inspekce a dalších. Prakticky data ze seznamů níže spojená do jednoho.
 
 Zdroje:
 - https://www.coi.cz/pro-spotrebitele/rizikove-e-shopy/
@@ -24,7 +24,7 @@ Bloklist: ``https://raw.githubusercontent.com/mikromcz/Blocklist/main/coi.txt``
 
 ## CZ dezinfo
 
-Seznam zpravodajskych a publicistickych webu, ktere jsou povazovany za siritele dezinformaci. Casto se podili na sireni agendy nazyvane ruska propaganda ci prokremelska dezinformacni kampan.
+Seznam zpravodajských a publicistických webů, které jsou považovány za šiřitele dezinformací. Často se podílí na šíření agendy nazývané ruská propaganda či prokremelská dezinformační kampaň.
 
 Zdroje:
 - https://cs.wikipedia.org/wiki/Seznam_dezinforma%C4%8Dn%C3%ADch_web%C5%AF_v_%C4%8De%C5%A1tin%C4%9B
@@ -38,9 +38,9 @@ Zdroje:
 
 Bloklist: ``https://raw.githubusercontent.com/mikromcz/Blocklist/main/dezinfo.txt``
 
-## Filmy a serialy online
+## Filmy a seriály online
 
-Online weby pro sledovani filmu a serialu, legalni i nelegalni. Vhodne napr. pro verejnou wifi, kde se streamovani blokuje cele.
+Online weby pro sledování filmů a seriálů, legální i nelegální. Vhodné např. pro veřejnou wifi, kde se streamování blokuje celé.
 
 Zdroje:
 - https://www.sitelike.org/similar/bombuj.tv/
