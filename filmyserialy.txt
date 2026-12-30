@@ -1,12 +1,12 @@
 !
-! Title: Filmy a serialy online (nelegalni)
-! Description: Online weby pro sledovani filmu a serialu
+! Title: Filmy a serialy online
+! Description: Online weby pro sledovani filmu a serialu, legalni i nelegalni. Vhodne napr. pro verejnou wifi.
 ! Source: https://www.sitelike.org/similar/bombuj.tv/
 !         https://www.sitelike.org/similar/sosac.tv/
 !         https://www.siteprice.org/similar-websites/sledujfilmy.online
 ! Author: mikrom
 !
-! Last modified: 2024-09-07
+! Last modified: 2026-12-30
 !
 
 ||befun.cz^

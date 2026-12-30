@@ -1,0 +1,10 @@
+# Domeny, ktere se nikdy nemaji blokovat. Jedna na radek, za # je poznamka.
+# Plati presne pro uvedenou domenu, ne pro jeji subdomeny.
+
+# Cele platformy, blokuji se jen konkretni podvodne subdomeny
+myshopify.com
+myshoplaza.com
+webflow.io
+sellhub.cx
+shein.com
+ulaanbaatar.mn

@@ -4,6 +4,12 @@ Seznamy blokování pro AdGuard apd.
 
 V AdGuard Home: Filters -> DNS Blocklists -> Add Blocklist.
 
+## Aktualizace
+
+``python aktualizuj.py`` stahne zdroje, doplni nove domeny do coi.txt a dezinfo.txt, seradi je a odebere duplicity. Staci Python 3, nic dalsiho se neinstaluje.
+
+Domeny, ktere se nemaji blokovat, patri do vyjimky.txt. Seznam filmyserialy.txt se udrzuje rucne.
+
 ## CZ rizikove eshopy
 
 Seznam rizikovych obchodu podle Ceske obchodni inspekce a dalsich. Prakticky data ze seznamu nize spojena do jednoho.
@@ -32,9 +38,9 @@ Zdroje:
 
 Bloklist: ``https://raw.githubusercontent.com/mikromcz/Blocklist/main/dezinfo.txt``
 
-## Filmy a serialy online (nelegalni)
+## Filmy a serialy online
 
-Online weby pro sledovani filmu a serialu.
+Online weby pro sledovani filmu a serialu, legalni i nelegalni. Vhodne napr. pro verejnou wifi, kde se streamovani blokuje cele.
 
 Zdroje:
 - https://www.sitelike.org/similar/bombuj.tv/
